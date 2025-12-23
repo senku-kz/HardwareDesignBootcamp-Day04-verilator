@@ -1,0 +1,17 @@
+# Verilator build output
+obj_dir/
+Valu*
+*.d
+*.o
+*.a
+*.so
+*.vcd
+
+# Build/run artifacts
+*.out
+*.exe
+*.log
+
+# Editor/OS noise
+.vscode/
+.DS_Store
